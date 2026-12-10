@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SB-Waschanlagen &amp; Waschboxen in Deutschland — Offene Regionalstatistik — Open MIT Dataset</title>
+  <meta name="description" content="Open JSON and CSV distribution of 3,991 German self-service car wash and SB-Waschbox locations across all 16 Bundeslaender and 150 top cities." />
+  <link rel="canonical" href="https://falopass.github.io/de-sb-waschanlagen-open-stats/" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "SB-Waschanlagen & Waschboxen in Deutschland — Offene Regionalstatistik",
+  "description": "Open JSON and CSV distribution of 3,991 German self-service car wash and SB-Waschbox locations across all 16 Bundeslaender and 150 top cities.",
+  "url": "https://falopass.github.io/de-sb-waschanlagen-open-stats/",
+  "license": "https://opensource.org/licenses/MIT",
+  "spatialCoverage": "Germany",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://falopass.github.io/de-sb-waschanlagen-open-stats/data/by-region.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://falopass.github.io/de-sb-waschanlagen-open-stats/data/regional-summary.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://falopass.github.io/de-sb-waschanlagen-open-stats/data/top-cities.csv"
+    }
+  ],
+  "isBasedOn": [
+    "https://waschboxkarte.de/"
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#f7f8fa; --card:#ffffff; --ink:#13202c; --muted:#4b5b6b; --border:#dce3ea; --accent:#0284c7; --soft:#eef4ff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:960px; margin:0 auto; padding:28px 18px 56px; }
+    .badge { display:inline-block; background:var(--soft); color:var(--accent); font-weight:700; font-size:12px; padding:4px 10px; border-radius:999px; letter-spacing:.03em; }
+    h1 { margin:10px 0 8px; font-size:clamp(1.55rem,3.3vw,2.1rem); line-height:1.2; }
+    .lead { margin:0; color:var(--muted); max-width:74ch; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:9px 14px; border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; border:1px solid var(--border); background:var(--card); color:var(--ink); }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin:20px 0; }
+    .kpi { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+    .kpi strong { display:block; font-size:1.35rem; color:var(--accent); }
+    .kpi span { font-size:12px; color:var(--muted); }
+    section { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+    h2 { margin:0 0 10px; font-size:1.12rem; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { font-size:11.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+    tr:last-child td { border-bottom:none; }
+    code { background:var(--bg); padding:2px 6px; border-radius:5px; font-size:13px; }
+    footer { font-size:13px; color:var(--muted); margin-top:24px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Open Data · MIT License · Updated 2026-12-10</span>
+      <h1>SB-Waschanlagen &amp; Waschboxen in Deutschland — Offene Regionalstatistik</h1>
+      <p class="lead">Open JSON and CSV distribution of 3,991 German self-service car wash and SB-Waschbox locations across all 16 Bundeslaender and 150 top cities.</p>
+      <div class="actions">
+        <a class="btn primary" href="data/by-region.csv">Download by-region.csv (1 KB)</a>
+        <a class="btn primary" href="data/regional-summary.json">Download regional-summary.json (10.1 KB)</a>
+        <a class="btn primary" href="data/top-cities.csv">Download top-cities.csv (4.1 KB)</a>
+        <a class="btn" href="https://waschboxkarte.de/">Open Interactive Resource (Waschboxkarte)</a>
+        <a class="btn" href="https://github.com/falopass/de-sb-waschanlagen-open-stats">GitHub Repository</a>
+        <a class="btn" href="https://falopass.github.io/">All Open Datasets</a>
+      </div>
+    </header>
+
+    <div class="kpis">
+      <div class="kpi"><strong>16</strong><span>Rows in primary CSV table</span></div>
+      <div class="kpi"><strong>3</strong><span>Machine-readable files (JSON/CSV)</span></div>
+      <div class="kpi"><strong>MIT</strong><span>Open reuse license</span></div>
+      <div class="kpi"><strong>Germany</strong><span>Geographic scope</span></div>
+    </div>
+
+    <section>
+      <h2>Dataset Preview</h2>
+      <p class="lead" style="margin-bottom:12px;">Showing first 16 of 16 rows from <code>data/by-region.csv</code>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>region</th><th>venue_count</th></tr></thead>
+          <tbody>
+          <tr><td>Nordrhein-Westfalen</td><td>569</td></tr>
+          <tr><td>Bayern</td><td>486</td></tr>
+          <tr><td>Baden-Württemberg</td><td>427</td></tr>
+          <tr><td>Niedersachsen</td><td>284</td></tr>
+          <tr><td>Hessen</td><td>182</td></tr>
+          <tr><td>Rheinland-Pfalz</td><td>120</td></tr>
+          <tr><td>Sachsen</td><td>98</td></tr>
+          <tr><td>Schleswig-Holstein</td><td>95</td></tr>
+          <tr><td>Sachsen-Anhalt</td><td>92</td></tr>
+          <tr><td>Brandenburg</td><td>87</td></tr>
+          <tr><td>Berlin</td><td>81</td></tr>
+          <tr><td>Thüringen</td><td>62</td></tr>
+          <tr><td>Mecklenburg-Vorpommern</td><td>50</td></tr>
+          <tr><td>Hamburg</td><td>45</td></tr>
+          <tr><td>Saarland</td><td>28</td></tr>
+          <tr><td>Bremen</td><td>24</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Interactive Explorer &amp; Attribution</h2>
+      <p>
+        This open dataset accompanies <a href="https://waschboxkarte.de/">Waschboxkarte (waschboxkarte.de)</a>,
+        where the complete interactive calculator or map is updated continuously without login walls.
+        Run <code>python3 scripts/inspect_dataset.py</code> locally to validate every file in <code>data/</code>.
+      </p>
+    </section>
+
+    <footer>
+      Published under the MIT License · Source: <a href="https://waschboxkarte.de/">waschboxkarte.de</a> ·
+      <a href="https://falopass.github.io/">Open Data Catalog</a>
+    </footer>
+  </main>
+</body>
+</html>
