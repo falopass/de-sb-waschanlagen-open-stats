@@ -1,0 +1,575 @@
+{
+  "domain": "waschboxkarte.de",
+  "generated_at": "2026-12-05T20:11:46.853Z",
+  "verified_venues": 2730,
+  "regions_count": 16,
+  "cities_count": 1405,
+  "by_region": [
+    {
+      "region": "Nordrhein-Westfalen",
+      "count": 569
+    },
+    {
+      "region": "Bayern",
+      "count": 486
+    },
+    {
+      "region": "Baden-Württemberg",
+      "count": 427
+    },
+    {
+      "region": "Niedersachsen",
+      "count": 284
+    },
+    {
+      "region": "Hessen",
+      "count": 182
+    },
+    {
+      "region": "Rheinland-Pfalz",
+      "count": 120
+    },
+    {
+      "region": "Sachsen",
+      "count": 98
+    },
+    {
+      "region": "Schleswig-Holstein",
+      "count": 95
+    },
+    {
+      "region": "Sachsen-Anhalt",
+      "count": 92
+    },
+    {
+      "region": "Brandenburg",
+      "count": 87
+    },
+    {
+      "region": "Berlin",
+      "count": 81
+    },
+    {
+      "region": "Thüringen",
+      "count": 62
+    },
+    {
+      "region": "Mecklenburg-Vorpommern",
+      "count": 50
+    },
+    {
+      "region": "Hamburg",
+      "count": 45
+    },
+    {
+      "region": "Saarland",
+      "count": 28
+    },
+    {
+      "region": "Bremen",
+      "count": 24
+    }
+  ],
+  "top_cities": [
+    {
+      "city": "Berlin",
+      "region": "Berlin",
+      "count": 81
+    },
+    {
+      "city": "Hamburg",
+      "region": "Hamburg",
+      "count": 45
+    },
+    {
+      "city": "München",
+      "region": "Bayern",
+      "count": 24
+    },
+    {
+      "city": "Köln",
+      "region": "Nordrhein-Westfalen",
+      "count": 22
+    },
+    {
+      "city": "Dresden",
+      "region": "Sachsen",
+      "count": 20
+    },
+    {
+      "city": "Dortmund",
+      "region": "Nordrhein-Westfalen",
+      "count": 19
+    },
+    {
+      "city": "Duisburg",
+      "region": "Nordrhein-Westfalen",
+      "count": 18
+    },
+    {
+      "city": "Bremen",
+      "region": "Bremen",
+      "count": 16
+    },
+    {
+      "city": "Nürnberg",
+      "region": "Bayern",
+      "count": 16
+    },
+    {
+      "city": "Karlsruhe",
+      "region": "Baden-Württemberg",
+      "count": 14
+    },
+    {
+      "city": "Düsseldorf",
+      "region": "Nordrhein-Westfalen",
+      "count": 14
+    },
+    {
+      "city": "Mannheim",
+      "region": "Baden-Württemberg",
+      "count": 13
+    },
+    {
+      "city": "Bielefeld",
+      "region": "Nordrhein-Westfalen",
+      "count": 13
+    },
+    {
+      "city": "Augsburg",
+      "region": "Bayern",
+      "count": 13
+    },
+    {
+      "city": "Wuppertal",
+      "region": "Nordrhein-Westfalen",
+      "count": 12
+    },
+    {
+      "city": "Magdeburg",
+      "region": "Sachsen-Anhalt",
+      "count": 12
+    },
+    {
+      "city": "Leipzig",
+      "region": "Sachsen",
+      "count": 12
+    },
+    {
+      "city": "Oberhausen",
+      "region": "Nordrhein-Westfalen",
+      "count": 11
+    },
+    {
+      "city": "Braunschweig",
+      "region": "Niedersachsen",
+      "count": 11
+    },
+    {
+      "city": "Saarbrücken",
+      "region": "Saarland",
+      "count": 11
+    },
+    {
+      "city": "Stuttgart",
+      "region": "Baden-Württemberg",
+      "count": 11
+    },
+    {
+      "city": "Kaiserslautern",
+      "region": "Rheinland-Pfalz",
+      "count": 10
+    },
+    {
+      "city": "Regensburg",
+      "region": "Bayern",
+      "count": 10
+    },
+    {
+      "city": "Wiesbaden",
+      "region": "Hessen",
+      "count": 10
+    },
+    {
+      "city": "Essen",
+      "region": "Nordrhein-Westfalen",
+      "count": 10
+    },
+    {
+      "city": "Hildesheim",
+      "region": "Niedersachsen",
+      "count": 9
+    },
+    {
+      "city": "Pforzheim",
+      "region": "Baden-Württemberg",
+      "count": 9
+    },
+    {
+      "city": "Mönchengladbach",
+      "region": "Nordrhein-Westfalen",
+      "count": 9
+    },
+    {
+      "city": "Solingen",
+      "region": "Nordrhein-Westfalen",
+      "count": 9
+    },
+    {
+      "city": "Reutlingen",
+      "region": "Baden-Württemberg",
+      "count": 9
+    },
+    {
+      "city": "Frankfurt am Main",
+      "region": "Hessen",
+      "count": 9
+    },
+    {
+      "city": "Hannover",
+      "region": "Niedersachsen",
+      "count": 9
+    },
+    {
+      "city": "Bergisch Gladbach",
+      "region": "Nordrhein-Westfalen",
+      "count": 9
+    },
+    {
+      "city": "Potsdam",
+      "region": "Brandenburg",
+      "count": 8
+    },
+    {
+      "city": "Gelsenkirchen",
+      "region": "Nordrhein-Westfalen",
+      "count": 8
+    },
+    {
+      "city": "Offenburg",
+      "region": "Baden-Württemberg",
+      "count": 8
+    },
+    {
+      "city": "Lübeck",
+      "region": "Schleswig-Holstein",
+      "count": 8
+    },
+    {
+      "city": "Kassel",
+      "region": "Hessen",
+      "count": 8
+    },
+    {
+      "city": "Aachen",
+      "region": "Nordrhein-Westfalen",
+      "count": 8
+    },
+    {
+      "city": "Rastatt",
+      "region": "Baden-Württemberg",
+      "count": 8
+    },
+    {
+      "city": "Rostock",
+      "region": "Mecklenburg-Vorpommern",
+      "count": 8
+    },
+    {
+      "city": "Bremerhaven",
+      "region": "Bremen",
+      "count": 8
+    },
+    {
+      "city": "Hagen",
+      "region": "Nordrhein-Westfalen",
+      "count": 7
+    },
+    {
+      "city": "Castrop-Rauxel",
+      "region": "Nordrhein-Westfalen",
+      "count": 7
+    },
+    {
+      "city": "Bochum",
+      "region": "Nordrhein-Westfalen",
+      "count": 7
+    },
+    {
+      "city": "Celle",
+      "region": "Niedersachsen",
+      "count": 7
+    },
+    {
+      "city": "Chemnitz",
+      "region": "Sachsen",
+      "count": 7
+    },
+    {
+      "city": "Münster",
+      "region": "Nordrhein-Westfalen",
+      "count": 7
+    },
+    {
+      "city": "Freiburg im Breisgau",
+      "region": "Baden-Württemberg",
+      "count": 7
+    },
+    {
+      "city": "Neuss",
+      "region": "Nordrhein-Westfalen",
+      "count": 7
+    },
+    {
+      "city": "Hanau",
+      "region": "Hessen",
+      "count": 7
+    },
+    {
+      "city": "Norderstedt",
+      "region": "Schleswig-Holstein",
+      "count": 6
+    },
+    {
+      "city": "Ingolstadt",
+      "region": "Bayern",
+      "count": 6
+    },
+    {
+      "city": "Paderborn",
+      "region": "Nordrhein-Westfalen",
+      "count": 6
+    },
+    {
+      "city": "Mainz",
+      "region": "Rheinland-Pfalz",
+      "count": 6
+    },
+    {
+      "city": "Erfurt",
+      "region": "Thüringen",
+      "count": 6
+    },
+    {
+      "city": "Hilden",
+      "region": "Nordrhein-Westfalen",
+      "count": 6
+    },
+    {
+      "city": "Hamm",
+      "region": "Nordrhein-Westfalen",
+      "count": 6
+    },
+    {
+      "city": "Backnang",
+      "region": "Baden-Württemberg",
+      "count": 6
+    },
+    {
+      "city": "Viersen",
+      "region": "Nordrhein-Westfalen",
+      "count": 6
+    },
+    {
+      "city": "Dorsten",
+      "region": "Nordrhein-Westfalen",
+      "count": 6
+    },
+    {
+      "city": "Hof",
+      "region": "Bayern",
+      "count": 6
+    },
+    {
+      "city": "Bietigheim-Bissingen",
+      "region": "Baden-Württemberg",
+      "count": 6
+    },
+    {
+      "city": "Halle (Saale)",
+      "region": "Sachsen-Anhalt",
+      "count": 6
+    },
+    {
+      "city": "Fürth",
+      "region": "Bayern",
+      "count": 6
+    },
+    {
+      "city": "Ludwigshafen am Rhein",
+      "region": "Rheinland-Pfalz",
+      "count": 6
+    },
+    {
+      "city": "Weinheim",
+      "region": "Baden-Württemberg",
+      "count": 5
+    },
+    {
+      "city": "Göttingen",
+      "region": "Niedersachsen",
+      "count": 5
+    },
+    {
+      "city": "Cottbus",
+      "region": "Brandenburg",
+      "count": 5
+    },
+    {
+      "city": "Landsberg am Lech",
+      "region": "Bayern",
+      "count": 5
+    },
+    {
+      "city": "Bonn",
+      "region": "Nordrhein-Westfalen",
+      "count": 5
+    },
+    {
+      "city": "Trier",
+      "region": "Rheinland-Pfalz",
+      "count": 5
+    },
+    {
+      "city": "Mülheim an der Ruhr",
+      "region": "Nordrhein-Westfalen",
+      "count": 5
+    },
+    {
+      "city": "Kiel",
+      "region": "Schleswig-Holstein",
+      "count": 5
+    },
+    {
+      "city": "Arnsberg",
+      "region": "Nordrhein-Westfalen",
+      "count": 5
+    },
+    {
+      "city": "Stade",
+      "region": "Niedersachsen",
+      "count": 5
+    },
+    {
+      "city": "Wolfsburg",
+      "region": "Niedersachsen",
+      "count": 5
+    },
+    {
+      "city": "Amberg",
+      "region": "Bayern",
+      "count": 5
+    },
+    {
+      "city": "Schwäbisch Gmünd",
+      "region": "Baden-Württemberg",
+      "count": 5
+    },
+    {
+      "city": "Lemgo",
+      "region": "Nordrhein-Westfalen",
+      "count": 5
+    },
+    {
+      "city": "Schwerin",
+      "region": "Mecklenburg-Vorpommern",
+      "count": 5
+    },
+    {
+      "city": "Rheine",
+      "region": "Nordrhein-Westfalen",
+      "count": 5
+    },
+    {
+      "city": "Buxtehude",
+      "region": "Niedersachsen",
+      "count": 5
+    },
+    {
+      "city": "Zwickau",
+      "region": "Sachsen",
+      "count": 5
+    },
+    {
+      "city": "Landshut",
+      "region": "Bayern",
+      "count": 5
+    },
+    {
+      "city": "Ibbenbüren",
+      "region": "Nordrhein-Westfalen",
+      "count": 5
+    },
+    {
+      "city": "Velbert",
+      "region": "Nordrhein-Westfalen",
+      "count": 4
+    },
+    {
+      "city": "Schorndorf",
+      "region": "Baden-Württemberg",
+      "count": 4
+    },
+    {
+      "city": "Siegen",
+      "region": "Nordrhein-Westfalen",
+      "count": 4
+    },
+    {
+      "city": "Goslar",
+      "region": "Niedersachsen",
+      "count": 4
+    },
+    {
+      "city": "Ahrensfelde",
+      "region": "Brandenburg",
+      "count": 4
+    },
+    {
+      "city": "Wunstorf",
+      "region": "Niedersachsen",
+      "count": 4
+    },
+    {
+      "city": "Neustadt am Rübenberge",
+      "region": "Niedersachsen",
+      "count": 4
+    },
+    {
+      "city": "Heilbronn",
+      "region": "Baden-Württemberg",
+      "count": 4
+    },
+    {
+      "city": "Gießen",
+      "region": "Hessen",
+      "count": 4
+    },
+    {
+      "city": "Friedrichshafen",
+      "region": "Baden-Württemberg",
+      "count": 4
+    },
+    {
+      "city": "Schwetzingen",
+      "region": "Baden-Württemberg",
+      "count": 4
+    },
+    {
+      "city": "Iserlohn",
+      "region": "Nordrhein-Westfalen",
+      "count": 4
+    },
+    {
+      "city": "Moers",
+      "region": "Nordrhein-Westfalen",
+      "count": 4
+    },
+    {
+      "city": "Pinneberg",
+      "region": "Schleswig-Holstein",
+      "count": 4
+    }
+  ]
+}
